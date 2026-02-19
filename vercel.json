@@ -1,11 +1,11 @@
 {
     "version": 2,
-    "builds": [
-        {
-            "src": "public/index.php",
-            "use": "vercel-php@0.8.0"
+    "framework": null,
+    "functions": {
+        "public/index.php": {
+            "runtime": "vercel-php@0.8.0"
         }
-    ],
+    },
     "routes": [
         {
             "src": "/(build|css|js|images|storage)/(.*)",
@@ -19,7 +19,9 @@
     "env": {
         "APP_ENV": "production",
         "APP_DEBUG": "true",
-        "APP_URL": "https://your-project.vercel.app",
-        "APP_KEY": "base64:YOUR_GENERATED_APP_KEY"
+        "APP_URL": "https://employee-management-system-z9ep.vercel.app",
+        "APP_KEY": "base64:jqs8ZABZ2qoT3rSsli+j4Dkm6CB9GyP3QjN5dyVCY/Q=",
+        "LOG_CHANNEL": "stderr",
+        "SESSION_DRIVER": "cookie"
     }
 }
